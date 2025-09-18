@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .parent {
+            background-color: rgb(18, 18, 18);
+            height: 100vh;
+            width: 100vw;
+        }
+        .logo{
+            display: flex;
+        }
+        .fa-solid{
+            background-color: white;
+            padding: 10px;
+        }
+
+        header {
+            height: 5%;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+       
+        }
+
+        
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        button {
+            background-color: white;
+            color: black;
+            border: none;
+            border-radius: 20px;
+            padding: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .mainchild {
+            height: 95%;
+            width: 100%;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .child1 {
+            width: 30%;
+            margin-bottom: 140px;
+
+        }
+
+        .child1 h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .child1 p {
+            margin-top: 40px;
+            margin-bottom: 30px;
+            font-size: 20px;
+        }
+
+        .bottom {
+         display: flex;
+         flex-direction: column;
+         gap:30px
+        }
+
+        .bottomrow1 {
+            display: flex;
+            justify-content: space-between;
+            /* gap: 100px; */
+        }
+
+        .bottom a {
+            font-size: 25px;
+            color: rgb(30, 96, 255);
+        }
+
+
+
+        .formbox {
+            background-color: black;
+            padding: 30px;
+            border-radius: 20px;
+            width: 30%;
+            height: 40%;
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+            justify-content: center;
+
+        }
+
+        .formbox input {
+            padding: 10px;
+        }
+
+        .row1 {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .row1child1,
+        .row1child2 {
+            display: flex;
+            flex-direction: column;
+            width: 48%;
+        }
+
+        .row1child1 input,
+        .row1child2 input {
+            border: none;
+            border-bottom: 1px solid white;
+            background-color: black;
+        }
+
+        .row2,
+        .row3 {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .row2 input {
+            border: none;
+            border-bottom: 1px solid white;
+            background-color: black;
+        }
+
+        textarea {
+            border: none;
+            border-bottom: 1px solid white;
+            background-color: black;
+        }
+
+        .btn {
+            background-color: rgb(30, 96, 255);
+            color: white;
+            cursor: pointer;
+            width: 100px;
+
+        }
+        span{
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <header>
+            <div class="logo"><a href=""><i class="fa-solid fa-image"></i></a>
+                 <h1>ideenTech</h1>
+            </div>
+            <nav>
+                <a href="about">About us</a>
+                <a href="services">Services</a>
+                <a href="portfolio">Portfolio</a>
+                <a href="insights">Insights</a>
+                <a href="career">Career</a>
+                <a href="contact">Contact</a>
+            </nav>
+            <button>Start Project</button>
+        </header>
+        <div class="mainchild">
+            <div class="child1">
+                <p> . Contact Us</p>
+                <h2> Let's make your <br>brand brilliant</h2>
+                <p style="color: rgb(151, 151, 151);"> If you would like to work with us or just want to get in touch,we'd love to hear from you!</p>
+                <div class="bottom">
+                    <div class="bottomrow1">
+                        <div class="btm1">
+                            <h3>Location</h3><br>Ernakulam,Kerala,India
+                        </div>
+                        <div class="btm2">
+                            <h3>Email</h3><br>info@ideenkreisetech.com <br>
+                        </div>
+                    </div>
+                    <a href="">+91 9961942022</a>
+                </div>
+
+            </div>
+            <form class="formbox ">
+                <div class="row1">
+                    <div class="row1child1">
+                        <label>Full Name <span>*</span></label>
+                        <input type="text" />
+                    </div>
+                    <div class="row1child2">
+                        <label>Email <span>*</span></label>
+                        <input type="email" />
+                    </div>
+                </div>
+
+                <div class="row2">
+                    <label>Mobile Number <span>*</span></label>
+                    <input type="tel" />
+                </div>
+                <div class="row3">
+                    <label>Your Requirement <span>*</span></label>
+                    <textarea rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn">Send </button>
+            </form>
+
+        </div>
+
+
+        
+            </div>
+            
+
+        
+ 
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+            background-color: rgb(222, 211, 222);
+            display: flex;
+            /* flex-wrap: wrap; */
+        }
+        .child{
+            background-color: aquamarine;
+            height: 200px;
+            width: 200px;
+            border: 1px solid black;
+        }
+
+        @media (max-width:1000px) {
+            .child{
+                background-color: yellowgreen;
+            }
+            body{
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="child">demo contentdemo contentdemo contentdemo contentdemo contentdemo contentdemo content</div>
+    <div class="child">demo contentdemo contentdemo contentdemo contentdemo contentdemo contentdemo content</div>
+    <div class="child">demo contentdemo contentdemo contentdemo contentdemo contentdemo contentdemo content</div>
+    <div class="child">demo contentdemo contentdemo contentdemo contentdemo contentdemo contentdemo content</div>
+    <div class="child">demo contentdemo contentdemo contentdemo contentdemo contentdemo contentdemo content</div>
+    <div class="child">demo contentdemo contentdemo contentdemo contentdemo contentdemo contentdemo content</div>
+
+
+
+    <div class="child1"></div>
+</body>
+</html>

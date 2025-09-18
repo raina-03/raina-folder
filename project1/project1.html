@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+        }
+
+        @media(max-width: 1180px) {
+            header {
+                display: flex;
+                flex-direction: column;
+                font-size: small;
+                justify-content: center;
+                position: sticky;
+                top: 0;
+            }
+
+            .headerright {
+                width: auto !important;
+            }
+
+            .headerleft {
+                display: flex;
+                flex-direction: column;
+                gap: 5px !important;
+                width: auto !important;
+            }
+
+            .logo {
+                display: flex;
+                justify-content: center;
+            }
+
+            .nav1 {
+                display: flex;
+                justify-content: center;
+            }
+
+            .nav2 {
+                float: none !important;
+                justify-content: center;
+            }
+
+            .page1 {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .part1,
+            .part2 {
+                width: 100% !important;
+            }
+
+            .page2 {
+                display: flex;
+                flex-direction: column;
+                height: auto !important;
+                /* background-color: brown; */
+                gap: 30px;
+                margin-top: 356px !important;
+            }
+
+            .pg2part1 {
+                /* background-color: orange!important; */
+                height: auto !important;
+                width: auto !important;
+            }
+
+            .pg2part2 {
+                width: 100%;
+                display: flex !important;
+                justify-content: center !important;
+                text-align: center !important;
+            }
+
+            .pg2child2 h1 {
+                display: flex !important;
+                justify-content: center !important;
+                font-size: 10px !important;
+            }
+
+            .pg2child2 p {
+                justify-content: center;
+                text-align: center;
+                font-size: 300px !important;
+            }
+
+            .page4 {
+                height: auto !important;
+
+            }
+
+            .pg4part1 img {
+                margin-top: 40px;
+
+            }
+
+            .page5 {
+                height: auto !important;
+                width: 100%;
+                display: flex !important;
+                flex-direction: column;
+
+            }
+
+            .pg5part2 img {
+                height: auto;
+                width: 300px;
+            }
+
+            .pg5part1 h2 {
+                margin-top: 150px;
+            }
+
+        }
+
+
+        @media(max-width:550px) {
+            .child1 h1 {
+                font-size: 25px !important;
+            }
+
+            .child1 p {
+                font-size: 15px !important;
+            }
+
+            .part1 {
+                width: auto !important;
+            }
+
+            .child1 {
+                margin: 30px !important;
+            }
+
+            .buttons {
+                margin: 30px !important;
+            }
+
+            .child2 {
+                width: 95%;
+            }
+
+            .page2 {
+                height: auto !important;
+                margin-top: 0px !important;
+
+            }
+
+            .pg2part1 {
+                height: 50% !important;
+                width: 100% !important;
+
+            }
+        }
+
+        .pg2child2 h1 {
+            font-size: 20px !important;
+        }
+
+        .pg2child2 p {
+            font-size: 15px !important;
+        }
+
+        @media(max-width:440px) {
+            .headerleft nav {
+                gap: 20px !important;
+                width: auto !important;
+                justify-content: center !important;
+            }
+
+            .page2 {
+                margin-top: 0px !important;
+            }
+
+            .pg2part1 img {
+                margin-bottom: 100px !important;
+                height: 300px;
+                width: 200px !important;
+                /* display: flex!important; */
+                /* justify-content: center!important; */
+
+            }
+
+            .pg2part1 {
+
+                display: flex !important;
+                /* align-items: center!important; */
+                justify-content: center;
+            }
+
+            .pg5child2 p {
+                font-size: 18px;
+            }
+
+            .page5 h2 {
+                font-size: 22px !important;
+            }
+
+            .pg5child2 img {
+                height: auto;
+                width: 180px !important;
+            }
+            .page7{
+                height: auto!important;
+            }
+
+        }
+
+
+        @media(max-width:680px) {
+            .page3 h2 {
+                margin-top: 100px;
+                /* height:100%;
+                width: 100%; */
+            }
+
+            .page3 {
+                height: auto !important;
+                width: 100%;
+            }
+
+            .page3 img {
+                /* width: 70px; */
+            }
+
+            .pg3row1,
+            .pg3row2 {
+                display: flex !important;
+                flex-wrap: wrap;
+                gap: 2px;
+
+
+            }
+        }
+
+        @media(max-width:680px) {
+            .pg5part2 img {
+                height: auto;
+                width: 250px;
+
+            }
+
+            .pg5part2 {
+                display: flex;
+                justify-content: center;
+            }
+
+            .pg6box {
+                height: auto;
+                width: 100px !important;
+                font-size: 10px !important;
+                padding: 0;
+                width: fit-content !important;
+            }
+
+        }
+
+        @media(max-width:750px) {
+            .pg5part2 img {
+                height: auto;
+                width: 280px !important;
+                justify-content: center !important;
+            }
+
+            .pg6box {
+                height: auto;
+                width: 450px;
+            }
+
+            .page6 h3 {
+                margin-bottom: 10px;
+            }
+
+        }
+
+        @media(max-width:620px) {
+            .pg5child2 p {
+                font-size: 18px !important;
+            }
+
+        }
+
+        @media(max-width:350px) {
+
+            .page5 {
+                height: auto;
+                width: auto !important;
+            }
+
+            .pg5part2 img {
+                height: auto !important;
+                width: 180px !important;
+            }
+        }
+
+
+
+
+
+        header {
+            width: 100vw;
+            display: flex;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .headerleft {
+            width: 50%;
+            background-color: rgb(18, 47, 60);
+            display: flex;
+            gap: 70px;
+        }
+
+        .headerleft nav {
+            display: flex;
+            gap: 60px;
+            margin-top: 10px;
+        }
+
+        .headerright {
+            width: 50%;
+            background-color: rgb(32, 185, 180);
+        }
+
+        .nav2 {
+            display: flex;
+            margin-top: 10px;
+            float: right;
+            gap: 10px;
+            font-size: 20px;
+        }
+
+
+        .page1 {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+        }
+
+        .part1 {
+            background-color: rgb(18, 47, 60);
+            color: white;
+            height: 100%;
+            width: 50%;
+        }
+
+        .logo {
+            display: flex;
+        }
+
+        .child1 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin: 90px;
+
+        }
+
+        .child1 h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .child1 p {
+            font-size: 20px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin: 90px;
+        }
+
+        .buttons button {
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+
+        }
+
+        .btn1 {
+            background-color: brown;
+            color: white;
+        }
+
+        .btn2 {
+            background-color: white;
+            color: black;
+        }
+
+        .circles {
+            position: fixed;
+            bottom: 20px;
+            left: 50px;
+            display: flex;
+            gap: 10px;
+
+        }
+
+        .btn3,
+        .btn4 {
+            width: 40px;
+            height: 40px;
+            background-color: rgb(32, 185, 180);
+            border: none;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .part2 {
+            background-color: rgb(32, 185, 180);
+            color: white;
+            width: 50%;
+            height: 100%;
+
+        }
+
+        .child2 {
+            display: flex;
+            justify-content: center;
+            /* margin-top: 40px; */
+            /* background-color: blue; */
+            height: 95%;
+        }
+
+        .child2 img {
+            width: inherit;
+            height: 90%;
+        }
+
+        .page2 {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            /* gap:30px; */
+        }
+
+        .pg2part1 {
+            width: 30%;
+            display: flex;
+            justify-content: center;
+            margin-top: 140px;
+        }
+
+        .pg2part2 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 30px;
+            width: 50%;
+        }
+
+        .pg2part1 img {
+            height: 70%;
+            width: 80%;
+            display: flex;
+        }
+
+        .pg2child2 {
+            display: flex;
+            flex-direction: column;
+            /* justify-content: center; */
+            /* align-items: center; */
+            /* margin: 90px; */
+        }
+
+        .pg2child2 h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .pg2child2 p {
+            font-size: 25px;
+        }
+
+        .pg2buttons {
+            display: flex;
+            gap: 15px;
+
+        }
+
+        .pg2buttons button {
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .pg2btn1 {
+            background-color: brown;
+            color: white;
+        }
+
+        .pg2btn2 {
+            background-color: rgb(18, 47, 60);
+            color: white;
+        }
+
+        .page3 {
+            background-color: rgb(32, 185, 180);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            gap: 50px;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .page3 h2 {
+            font-size: 28px;
+            margin-bottom: 40px;
+        }
+
+        .pg3row1,
+        .pg3row2 {
+            display: flex;
+            justify-content: center;
+            gap: 150px;
+
+        }
+
+        .c {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .c img {
+            height: 100px;
+            width: 100px;
+        }
+
+        .page4 {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            /* background-color: yellow; */
+        }
+
+        .pg4part1 img {
+            width: 70%;
+            height: auto;
+        }
+
+        .pg4part2 h2,
+        p {
+            text-align: center;
+        }
+
+        .pg4part2 p {
+            font-size: 20px;
+            margin: 30px;
+        }
+
+        .pg4part2 button {
+            padding: 15px;
+            background-color: brown;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+
+        }
+
+        .page5 {
+            height: 60vh;
+            width: 100vw;
+            /* background-color: blueviolet; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* padding: 80px; */
+
+
+        }
+
+        .page5 h2 {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+
+        .pg5part1,
+        .pg5part2 {
+            height: 100%;
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .pg5part2 img {
+            height: auto;
+            width: 500px;
+        }
+
+        .pg5child1 {
+            display: flex;
+            gap: 40px;
+        }
+
+        .pg5child2 {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pg5child2 span {
+            color: red;
+        }
+
+        .pg5child1 img {
+            border-radius: 50%;
+            height: 60px;
+            width: 60px;
+            background-color: rgb(18, 47, 60);
+            margin-bottom: 20px;
+        }
+
+        .pg5child1 p {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .page6 {
+            height: 50vh;
+            width: 100vw;
+            /* background-color: blanchedalmond; */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page6 h2 {
+            margin-top: 30px;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .pg6box {
+            /* position: relative; */
+            width: 550px;
+            /* width: 100%; */
+            padding: 40px 40px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+        }
+
+        .page6 h3 {
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .page7 {
+            background-color: rgb(18, 47, 60);
+            height: 70vh;
+            width: 100vw;
+            padding-top: 50px;
+
+            color: white;
+        }
+
+        .pg7child1 {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .pg7logo {
+            display: flex;
+            margin-right: 750px;
+        }
+
+        .pg7icons {
+            /* margin-right: 10px; */
+            color: white;
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+            margin-right: 50px;
+        }
+
+        .pg7column {
+            display: flex;
+            justify-content:space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .pg7column div {
+            margin: 10px;
+        }
+
+        .pg7link4 {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .pg7link1 nav{
+            display: flex;
+            flex-direction: column;
+        }
+        .pg7link2 p,.pg7link3 p{
+            text-align: left;
+        }
+        .pg7link4 button{
+            background-color: brown;
+            border: 1px solid white;
+        }
+        .pg7link1,.pg7link2,.pg7link3,.pg7link4{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+       
+        .pg7bottom{
+            display: flex;
+            justify-content: center;
+            margin-top: 150px;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .btmlink1,.btmlink2,.btmlink3{
+            display: flex;
+            gap: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="headerleft">
+            <div class="logo"><img src="images/logo.png" alt="">
+                <h1>Spering</h1>
+            </div>
+            <nav class="nav1">
+                <a href="home">Home</a>
+                <a href="about">About</a>
+                <a href="work">Work</a>
+                <a href="category">Category</a>
+            </nav>
+        </div>
+        <div class="headerright">
+            <nav class="nav2">
+                <a href="login">Login</a>
+                <a href="search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="close"><i class="fa-solid fa-xmark"></i></a>
+            </nav>
+        </div>
+    </header>
+    <div class="page1">
+        <div class="part1">
+            <div class="child1">
+                <h1>YOU CAN<br>HIRE FREELANCER<br>HERE</h1>
+                <p>It is a long established fact that a reader will be distracted by the readable content of a page</p>
+            </div>
+            <div class="buttons">
+                <button class="btn1">About Us</button>
+                <button class="btn2">Get A Quote</button>
+            </div>
+            <div class="circles">
+                <div class="btn3"> <i class="fa-solid fa-arrow-left"></i></div>
+                <div class="btn4"> <i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+
+        </div>
+        <div class="part2">
+            <div class="child2">
+                <img src="images/slider-img.png" alt="">
+            </div>
+
+        </div>
+    </div>
+    <div class="page2">
+        <div class="pg2part1">
+            <img src="images/experience-img.jpg" alt="">
+        </div>
+        <div class="pg2part2">
+            <div class="pg2child2">
+                <h1>BEST EXPERIENCED FREELANCER HERE</h1>
+                <P>It is a long established fact that a reader will be distracted by the readable content of a page when
+                    looking at its layout.The point of using Lorem Ipsum is that it has a more-or-less normal
+                    distribution of letters. </P>
+            </div>
+            <div class="pg2buttons">
+                <button class="pg2btn1">Read More</button>
+                <button class="pg2btn2">Hire</button>
+            </div>
+
+        </div>
+    </div>
+    <div class="page3">
+        <h2>CATEGORY</h2>
+        <div class="pg3row1">
+            <div class="c">
+                <img src="images/c1.png" alt=""><span>Design&Arts</span>
+            </div>
+            <div class="c">
+                <img src="images/c2.png" alt=""><span>Web Development</span>
+            </div>
+            <div class="c">
+                <img src="images/c3.png" alt=""><span>SEO Marketing</span>
+            </div>
+        </div>
+        <div class="pg3row2">
+            <div class="c">
+                <img src="images/c4.png" alt=""><span>Video Editing</span>
+            </div>
+            <div class="c">
+                <img src="images/c5.png" alt=""><span>Logo Design</span>
+            </div>
+            <div class="c">
+                <img src="images/c6.png" alt=""><span>Game Design</span>
+            </div>
+        </div>
+    </div>
+    <div class="page4">
+        <div class="pg4part1">
+            <img src="images/about-img.jpg" alt="">
+        </div>
+        <div class="pg4part2">
+            <h2>ABOUT SPERING COMPANY</h2>
+            <p>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form,
+                by injected humour, or randomised words which don't look even slightly believable.
+                If youThere are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form,
+                by injected humour, or randomised words which don't look even slightly believable.
+            </p>
+            <div class="pg4button">
+                <button>Read More</button>
+            </div>
+        </div>
+    </div>
+    <div class="page5">
+        <div class="pg5part1">
+            <h2>WORK FREELANCEER HAS DONE</h2>
+            <div class="pg5child1">
+                <img src="images/f1.png" alt="">
+                <div class="pg5child2">
+                    <span>$250 Million</span>
+                    <p>Paid to Freelancers</p>
+                </div>
+            </div>
+            <div class="pg5child1">
+                <img src="images/f2.png" alt="">
+                <div class="pg5child2">
+                    <span>2 Million</span>
+                    <p>Paid Invoices</p>
+                </div>
+            </div>
+            <div class="pg5child1">
+                <img src="images/f3.png" alt="">
+                <div class="pg5child2">
+                    <span>700,000</span>
+                    <p>Worldwide Freelancer</p>
+                </div>
+            </div>
+            <div class="pg5child1">
+                <img src="images/f4.png" alt="">
+                <div class="pg5child2">
+                    <span>98%</span>
+                    <p>Customer Satisfaction Rate</p>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="pg5part2">
+            <img src="images/freelance-img.jpg" alt="">
+        </div>
+    </div>
+    <div class="page6">
+        <h2>TESTIMONIAL</h2>
+        <div class="pg6box">
+            <h3>John Hissona</h3>
+            <div class="pg6text">
+                <p>passages of lorem ipsum available,but the majority have sufferd alteration in some form,by injected
+                    humour,or randomised words which don't look even slightly believable.There are many variations of
+                    passages of Lorem Ipsum available,but the majority have suffered alteration.
+                </p>
+
+                <div class="pg6icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="page7">
+        <div class="pg7child1">
+            <div class="pg7logo">
+                <img src="images/logo.png" alt="">
+                <h2>Spering</h2>
+            </div>
+            <div class="pg7icons">
+                <div class="pg7icon"><i class="fa-brands fa-facebook-f"></i></div>
+                <div class="pg7icon"><i class="fa-brands fa-twitter"></i></div>
+                <div class="pg7icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="pg7icon"><i class="fa-brands fa-instagram"></i></div>
+                <div class="pg7icon"><i class="fa-brands fa-youtube"></i></div>
+
+            </div>
+
+        </div>
+        <div class="pg7column">
+            <div class="pg7link1">
+                <h4>USEFUL LINK</h4>
+
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Work</a>
+                    <a href="#">Category</a>
+                </nav>
+
+
+
+            </div>
+            <div class="pg7link2">
+                <h4>OFFICES</h4>
+                <p>Readable content of <br>a page when <br>looking at its <br>layout readable <br>content of a page <br>
+                    when looking at its layout</p>
+
+            </div>
+            <div class="pg7link3">
+                <h4>INFORMATION</h4>
+                <p>Readable content of <br>a page when <br>looking at its <br>layout readable <br>content of a page <br>
+                    when looking at its layout</p>
+            </div>
+            <div class="pg7link4">
+                <h4>NEWSLETTER</h4>
+                <input type="email" placeholder="Email">
+                <button>SUBSCRIBE</button>
+            </div>
+        </div>
+        <div class="pg7bottom">
+            <div class="btmlink1"><i class="fa-solid fa-location-dot"></i>
+                <p>Location</p>
+            </div>
+            <div class="btmlink2">
+                <i class="fa-solid fa-envelope"></i>
+                <p> mail@domain.com</p>
+            </div>
+            <div class="btmlink3">
+                <i class="fa-solid fa-phone"></i>
+                <p>+01 1234567890</p>
+            </div>
+
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>

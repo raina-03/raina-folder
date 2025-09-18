@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .Parent {
+            height: 100vh;
+            width: 100vw;
+        }
+
+        header {
+            height: 5%;
+            background-color: rgb(169, 20, 169);
+            color: yellow;
+            display: flex;
+            justify-content: space-around;
+            
+        }
+
+        a {
+            color: yellow;
+            text-decoration: none;
+            margin: 10px;
+        }
+        .mainchild{
+            width: 100vw;
+            height: 85%;
+            display: flex;
+
+        }
+        .child1{
+            background-color: orange;
+            width: 50%;
+            height: 100%;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+        }
+        .child2{
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+        .mainchild1{
+            background-color: white;
+            color: black;
+            text-align: center;
+        }
+        .cards{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+
+        }
+        .card{
+             background-color: rebeccapurple;
+             width: 130px;
+             height: 180px;
+             border-radius: 8px;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+        }
+        .subchild1{
+            background-color:mediumpurple;
+            height: 50%;
+            color: white;
+        }
+        .subchild2{
+            background-color: rgb(13, 102, 13);
+            color: white;
+            height: 50%;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            justify-content: center;
+            gap: 30px;
+        }
+        .boxes{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            justify-content: space-evenly;
+        }
+        .box1{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: lightpink;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box2{
+             width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: blue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box3{
+             width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: lightgreen;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        footer{
+            display: flex;
+            justify-content: space-around;
+            height: 10%;
+        }
+        .contact{
+             background-color: aqua;
+             width: 28%;
+        }
+        .address{
+             background-color: aqua;
+             width: 33%;
+        }
+        .join{
+             background-color: aqua;
+             width: 33%;
+        }
+     
+
+      
+    </style>
+</head>
+
+<body>
+    <div class="Parent">
+        <header><b>LOGO</b>
+            <nav>
+                <a href="home">Home</a>
+                <a href="about">About</a>
+                <a href="gallery">Gallery</a>
+                <a href="career">Career</a>
+                <a href="contact">Contact</a>
+            </nav>
+        </header>
+        <div class="mainchild">
+            <div class="child1">
+                <div class="mainchild1"> <b>  Main child 1 </b></div>
+                <div class="cards">
+                    <div class="card">Card 1</div>
+                    <div class="card">Card 2</div>
+                    <div class="card">Card 3</div>
+                    <div class="card">Card 4</div>
+                </div>
+            </div>
+
+            <div class="child2">
+                <div class="subchild1">Sub</div>
+                <div class="subchild2">
+                    <div>Sub</div>
+                    <div class="boxes">
+                        <div class="box1">Box</div>
+                        <div class="box2">Box</div>
+                        <div class="box3">Box</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+       <footer>
+        <div class="contact"><b>LOGO</b><br>
+            logo@gmail.com <br>
+            7872837628
+        </div>
+        <div class="address"><b>Address:</b> <br>
+            Thiruvananthapuram,Kerala 694402
+        </div>
+        <div class="join"><b>Join with us</b> <br>
+            icons
+        </div>
+
+    </footer>
+  
+
+    </div>
+    
+   
+
+</body>
+
+</html>
